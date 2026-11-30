@@ -7,6 +7,12 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-heading: var(--font-sans);
+
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -46,28 +52,38 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Paleta personalizada de carpetas de archivo */
+  --color-folder-pink: #f4b8ce;
+  --color-folder-sage: #9eb870;
+  --color-folder-kraft: #e2be8d;
+  --color-folder-blue: #7ab3df;
+  --color-folder-terracotta: #df9a78;
+  --color-sticky-yellow: #fef08a;
+
+
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --radius: 0.75rem;
+  --background: oklch(0.972 0.008 85);
+  --foreground: oklch(0.21 0.015 55);
+  --card: oklch(0.992 0.004 85);
+  --card-foreground: oklch(0.21 0.015 55);
+  --popover: oklch(0.992 0.004 85);
+  --popover-foreground: oklch(0.21 0.015 55);
+  --primary: oklch(0.23 0.018 55);
+  --primary-foreground: oklch(0.98 0.005 85);
+  --secondary: oklch(0.935 0.012 80);
+  --secondary-foreground: oklch(0.23 0.018 55);
+  --muted: oklch(0.94 0.01 80);
+  --muted-foreground: oklch(0.48 0.015 60);
+  --accent: oklch(0.92 0.02 75);
+  --accent-foreground: oklch(0.21 0.015 55);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: oklch(0.86 0.015 75);
+  --input: oklch(0.86 0.015 75);
+  --ring: oklch(0.55 0.03 60);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -122,6 +138,16 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
   }
+}
+
+
+/* Cuadrícula sutil tipo papel de estudio para el escritorio */
+.bg-desktop-grid {
+  background-color: var(--background);
+  background-image:
+    linear-gradient(to right, rgba(30, 28, 26, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 28, 26, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
