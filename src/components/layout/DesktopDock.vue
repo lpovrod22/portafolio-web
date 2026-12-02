@@ -53,7 +53,7 @@ function estaActivo(rutaItem: string) {
         class="group relative flex flex-col items-center"
       >
         <span
-          class="pointer-events-none absolute -top-8 rounded-md border border-border bg-foreground px-2 py-0.5 font-mono text-[10px] text-background opacity-0 shadow-sm transition-opacity group-hover:opacity-100"
+          class="pointer-events-none absolute -top-9 z-20 whitespace-nowrap rounded-md border border-border bg-foreground px-2.5 py-0.5 font-mono text-[10px] text-background opacity-0 shadow-sm transition-opacity group-hover:opacity-100"
         >
           {{ item.nombre }}
         </span>
@@ -83,7 +83,7 @@ function estaActivo(rutaItem: string) {
         class="group relative flex flex-col items-center"
       >
         <span
-          class="pointer-events-none absolute -top-8 rounded-md border border-border bg-foreground px-2 py-0.5 font-mono text-[10px] text-background opacity-0 shadow-sm transition-opacity group-hover:opacity-100"
+          class="pointer-events-none absolute -top-9 z-20 whitespace-nowrap rounded-md border border-border bg-foreground px-2.5 py-0.5 font-mono text-[10px] text-background opacity-0 shadow-sm transition-opacity group-hover:opacity-100"
         >
           Instagram
         </span>

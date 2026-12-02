@@ -1,12 +1,5 @@
 <script setup lang="ts">
-import {
-  ArrowUpRight,
-  CheckSquare,
-  FileText,
-  FolderOpen,
-  Sparkles,
-  Square,
-} from '@lucide/vue'
+
 import { ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import { Badge } from '@/components/ui/badge'
@@ -18,23 +11,10 @@ const { perfil, categorias, proyectosDestacados, contarProyectos } = usePortfoli
 // Estado reactivo para abrir/cerrar la ventana de bienvenida del escritorio
 const ventanaAbierta = ref(true)
 
-// Nota adhesiva interactiva en el escritorio
-const notasEstudio = ref([
-  { id: 1, texto: 'Revisar estampas de Xilografía', hecha: true },
-  { id: 2, texto: 'Explorar piezas de Escultura y moldes', hecha: false },
-  { id: 3, texto: 'Ver proyectos de Vídeo y Stop Motion', hecha: false },
-  { id: 4, texto: 'Consultar encargos e ilustración textil', hecha: false },
-])
 
 // Control por si alguna imagen aún no se ha copiado a public/images/
 const imagenesConError = ref<Record<string, boolean>>({})
 
-function alternarNota(id: number) {
-  const nota = notasEstudio.value.find((item) => item.id === id)
-  if (nota) {
-    nota.hecha = !nota.hecha
-  }
-}
 
 function marcarErrorImagen(idProyecto: string) {
   imagenesConError.value[idProyecto] = true
@@ -180,36 +160,6 @@ function marcarErrorImagen(idProyecto: string) {
             </div>
           </div>
         </article>
-
-        <!-- Nota adhesiva interactiva -->
-        <aside
-          class="rounded-2xl border border-border/80 bg-sticky-yellow/75 p-4 shadow-xs"
-        >
-          <div class="mb-2.5 flex items-center justify-between">
-            <span class="font-mono text-xs font-medium text-foreground">
-              notas_estudio.todo
-            </span>
-            <span class="font-mono text-[11px] text-muted-foreground">
-              clic para marcar
-            </span>
-          </div>
-
-          <ul class="space-y-2">
-            <li v-for="nota in notasEstudio" :key="nota.id">
-              <button
-                type="button"
-                class="flex w-full items-center gap-2.5 text-left text-xs text-foreground transition-opacity hover:opacity-80 sm:text-sm"
-                @click="alternarNota(nota.id)"
-              >
-                <CheckSquare v-if="nota.hecha" class="size-4 shrink-0 text-foreground" />
-                <Square v-else class="size-4 shrink-0 text-muted-foreground" />
-                <span :class="nota.hecha ? 'line-through opacity-60' : ''">
-                  {{ nota.texto }}
-                </span>
-              </button>
-            </li>
-          </ul>
-        </aside>
       </div>
     </section>
 
