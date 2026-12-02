@@ -81,10 +81,10 @@ export const PROYECTOS: Proyecto[] = [
     tecnica: 'Xilografía sobre papel · Pruebas de color',
     descripcion:
       'Estampa xilográfica que juega con la tipografía bloqueada y el gesto irónico de un personaje central. El proyecto explora cómo varía la fuerza gráfica de una misma matriz mediante distintas pruebas de entintado sobre papel.',
-    imagenPrincipal: '/images/xilografia/shut-up-negra.jpg',
+    imagenPrincipal: '/images/xilografia/shut-up-negro.jpg',
     destacado: true,
     variantes: [
-      { etiqueta: 'Tinta negra', imagen: '/images/xilografia/shut-up-negra.jpg' },
+      { etiqueta: 'Tinta negra', imagen: '/images/xilografia/shut-up-negro.jpg' },
       {
         etiqueta: 'Experimentación con restos de negro y rojo',
         imagen: '/images/xilografia/shut-up-rojo.jpg'
@@ -174,10 +174,11 @@ export const PROYECTOS: Proyecto[] = [
     destacado: true,
     variantes: [
       { etiqueta: 'Conjunto escultórico', imagen: '/images/escultura/mentiras-conjunto.jpg' },
-      { etiqueta: 'Detalle moldes con alginato', imagen: '/images/escultura/mentiras-detalle-1.jpg' },
+      { etiqueta: 'Detalle moldes 1', imagen: '/images/escultura/mentiras-detalle-1.jpg' },
+      { etiqueta: 'Detalle moldes 2', imagen: '/images/escultura/mentiras-detalle-2.jpg' },
       {
         etiqueta: 'Detalle estructura de metal oxidado',
-        imagen: '/images/escultura/mentiras-detalle-2.jpg'
+        imagen: '/images/escultura/mentiras-detalle-3.jpg'
       }
     ]
   },
@@ -190,18 +191,22 @@ export const PROYECTOS: Proyecto[] = [
     tecnica: 'Instalación objetual · Metal y archivo fotográfico',
     descripcion:
       'Pieza escultórica de carácter íntimo que transforma un soporte metálico cotidiano en un dispositivo de memoria donde se suspenden imágenes familiares.',
-    imagenPrincipal: '/images/escultura/recuerdos-imperdibles.jpg'
+    imagenPrincipal: '/images/escultura/recuerdos-imperdibles-1.jpg',
+    variantes: [
+      { etiqueta: 'Vista general', imagen: '/images/escultura/recuerdos-imperdibles-1.jpg' },
+      { etiqueta: 'Detalle de archivo', imagen: '/images/escultura/recuerdos-imperdibles-2.jpg' }
+    ]
   },
   {
     id: 'esc-3',
-    ruta: 'sombrero',
-    titulo: 'Sombrero',
+    ruta: 'sombreros',
+    titulo: 'Sombreros',
     categoria: 'escultura',
     anio: '2024',
     tecnica: 'Modelado y reproducción volumétrica',
     descripcion:
       'Exploración formal y de textura alrededor de un objeto reconocible, trabajando el diálogo entre el original y su réplica escultórica.',
-    imagenPrincipal: '/images/escultura/sombrero.jpg'
+    imagenPrincipal: '/images/escultura/sombreros.jpg'
   },
   {
     id: 'esc-4',
@@ -223,7 +228,7 @@ export const PROYECTOS: Proyecto[] = [
     tecnica: 'Fotografía escultórica y luz',
     descripcion:
       'Investigación visual sobre color, textura orgánica y punto de vista aplicada al registro de objetos y materia.',
-    imagenPrincipal: '/images/escultura/estudios-fotografia-1.jpg'
+    imagenPrincipal: '/images/escultura/estudio-fotografico-1.jpg'
   },
   {
     id: 'esc-6',
@@ -234,7 +239,7 @@ export const PROYECTOS: Proyecto[] = [
     tecnica: 'Composición de taller y documentación',
     descripcion:
       'Registro cenital de herramientas, pigmentos y materiales de trabajo como extensión visual del proceso escultórico en el aula.',
-    imagenPrincipal: '/images/escultura/estudio-fotografia-2.jpg'
+    imagenPrincipal: '/images/escultura/estudio-fotografico-2.jpg'
   },
 
   // --- ABSTRACCIÓN ---
@@ -273,7 +278,17 @@ export const PROYECTOS: Proyecto[] = [
     descripcion:
       'Pieza audiovisual que explora la percepción sensorial, el desplazamiento y el tratamiento gráfico de la imagen en movimiento.',
     imagenPrincipal: '/images/video/viaje-portada.jpg',
-    youtubeId: ''
+    youtubeId: '',
+    variantes: [
+      { etiqueta: 'Portada', imagen: '/images/video/viaje-portada.jpg' },
+      { etiqueta: 'Fotograma 1', imagen: '/images/video/viaje-1.jpg' },
+      { etiqueta: 'Fotograma 2', imagen: '/images/video/viaje-2.jpg' },
+      { etiqueta: 'Fotograma 3', imagen: '/images/video/viaje-3.jpg' },
+      { etiqueta: 'Fotograma 4', imagen: '/images/video/viaje-4.jpg' },
+      { etiqueta: 'Fotograma 5', imagen: '/images/video/viaje-5.jpg' },
+      { etiqueta: 'Fotograma 6', imagen: '/images/video/viaje-6.jpg' },
+      { etiqueta: 'Fotograma 7', imagen: '/images/video/viaje-7.jpg' }
+    ]
   },
   {
     id: 'vid-2',
@@ -300,7 +315,14 @@ export const PROYECTOS: Proyecto[] = [
       'Pieza de animación fotograma a fotograma donde tipografía, objetos y recortes cobran movimiento físico siguiendo el recorrido de un paseo.',
     imagenPrincipal: '/images/stopmotion/paseo-portada.jpg',
     youtubeId: '',
-    destacado: true
+    destacado: true,
+    variantes: [
+      { etiqueta: 'Portada', imagen: '/images/stopmotion/paseo-portada.jpg' },
+      { etiqueta: 'Secuencia 1', imagen: '/images/stopmotion/paseo-1.jpg' },
+      { etiqueta: 'Secuencia 2', imagen: '/images/stopmotion/paseo-2.jpg' },
+      { etiqueta: 'Secuencia 3', imagen: '/images/stopmotion/paseo-3.jpg' },
+      { etiqueta: 'Secuencia 4', imagen: '/images/stopmotion/paseo-4.jpg' }
+    ]
   },
 
   // --- ENCARGOS ---
@@ -313,7 +335,12 @@ export const PROYECTOS: Proyecto[] = [
     tecnica: 'Diseño gráfico e impresión textil',
     descripcion:
       'Diseño de camiseta conmemorativa inspirado en los paneles de salidas aeroportuarias, adaptando horarios y destinos reales a una tipografía limpia de lectura inmediata.',
-    imagenPrincipal: '/images/encargos/salidas.jpg'
+    imagenPrincipal: '/images/encargos/salidas-1.jpg',
+    variantes: [
+      { etiqueta: 'Diseño principal', imagen: '/images/encargos/salidas-1.jpg' },
+      { etiqueta: 'Detalle gráfico', imagen: '/images/encargos/salidas-2.jpg' },
+      { etiqueta: 'Aplicación textil', imagen: '/images/encargos/salidas-3.jpg' }
+    ]
   },
   {
     id: 'enc-2',
@@ -324,8 +351,13 @@ export const PROYECTOS: Proyecto[] = [
     tecnica: 'Ilustración vectorial y diseño textil',
     descripcion:
       'Propuesta de ilustración personaje-mascota y lettering para camiseta inspirada en el universo festivo de La Fúmiga ("No et falte jo / No em faltes tu").',
-    imagenPrincipal: '/images/encargos/la-fumiga.jpg',
-    destacado: true
+    imagenPrincipal: '/images/encargos/la-fumiga-1.jpg',
+    destacado: true,
+    variantes: [
+      { etiqueta: 'Ilustración final', imagen: '/images/encargos/la-fumiga-1.jpg' },
+      { etiqueta: 'Detalle trazo y color', imagen: '/images/encargos/la-fumiga-2.jpg' },
+      { etiqueta: 'Propuesta sobre prenda', imagen: '/images/encargos/la-fumiga-3.jpg' }
+    ]
   },
   {
     id: 'enc-3',
@@ -336,6 +368,13 @@ export const PROYECTOS: Proyecto[] = [
     tecnica: 'Identidad visual, indumentaria y diseño editorial',
     descripcion:
       'Proyecto integral para la comisión de fiestas de Valdemoro Sierra (Cuenca): creación de emblema, diseño de sudaderas personalizadas y maquetación del programa oficial de fiestas (11 al 15 de agosto).',
-    imagenPrincipal: '/images/encargos/valdemoro-sierra.jpg'
+    imagenPrincipal: '/images/encargos/valdemoro-sierra-1.jpg',
+    variantes: [
+      { etiqueta: 'Identidad principal', imagen: '/images/encargos/valdemoro-sierra-1.jpg' },
+      { etiqueta: 'Diseño sudadera', imagen: '/images/encargos/valdemoro-sierra-2.jpg' },
+      { etiqueta: 'Programa de fiestas 1', imagen: '/images/encargos/valdemoro-sierra-3.jpg' },
+      { etiqueta: 'Programa de fiestas 2', imagen: '/images/encargos/valdemoro-sierra-4.jpg' },
+      { etiqueta: 'Detalle maquetación', imagen: '/images/encargos/valdemoro-sierra-5.jpg' }
+    ]
   }
 ]
