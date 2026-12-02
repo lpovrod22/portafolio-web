@@ -278,7 +278,7 @@ export const PROYECTOS: Proyecto[] = [
     descripcion:
       'Pieza audiovisual que explora la percepción sensorial, el desplazamiento y el tratamiento gráfico de la imagen en movimiento.',
     imagenPrincipal: '/images/video/viaje-portada.jpg',
-    youtubeId: '',
+    youtubeId: 'wht2OWxn_5A',
     variantes: [
       { etiqueta: 'Portada', imagen: '/images/video/viaje-portada.jpg' },
       { etiqueta: 'Fotograma 1', imagen: '/images/video/viaje-1.jpg' },
@@ -300,7 +300,7 @@ export const PROYECTOS: Proyecto[] = [
     descripcion:
       'Relato audiovisual en formato pantalla dividida que contrapone acciones cotidianas con ritmo humorístico y montaje paralelo.',
     imagenPrincipal: '/images/video/2-por-1-portada.jpg',
-    youtubeId: ''
+    youtubeId: 'dHM5wrz65Rw'
   },
 
   // --- STOPMOTION ---
@@ -314,7 +314,7 @@ export const PROYECTOS: Proyecto[] = [
     descripcion:
       'Pieza de animación fotograma a fotograma donde tipografía, objetos y recortes cobran movimiento físico siguiendo el recorrido de un paseo.',
     imagenPrincipal: '/images/stopmotion/paseo-portada.jpg',
-    youtubeId: '',
+    youtubeId: '50OYsqAF7Dk',
     destacado: true,
     variantes: [
       { etiqueta: 'Portada', imagen: '/images/stopmotion/paseo-portada.jpg' },
